@@ -15,6 +15,7 @@
   - `Squad Posts`
   - `Squad Games`
   - `Squad Events`
+  - `Squad Genre`
 
 ## 4. User Profile
 - Users have a public profile with a list of their favorite games and `Squads` they have joined
@@ -36,9 +37,11 @@
 ## 8. Home Page
 - Home Page will have:
   - List of groups near you
+  - List of most popular `squads` (listed by number of users)
+  - List of squads by genre
   
 
-## 8. Production README
+## 9. Production README
 
 - Brief explanation of what the app is and does
 - How to start development environment
@@ -48,7 +51,3 @@
 - Discussion of two features that show off the team's technical abilities
 - Discussion of both challenges faced and the way the team solved them
 - Code snippets to highlight the best code
-
-## BONUS
-- Collection: By Genre
-- The upvote count is displayed for each song
