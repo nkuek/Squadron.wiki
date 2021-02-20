@@ -23,9 +23,9 @@ Schema for PostgresQL using Sequelize ORM
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
-| `Title`           | string    | not null, unique          |
-| `Developer`       | string    | not null, unique          |
-| `Genre`       | string    | not null, unique          |
+| `title`           | string    | not null, unique          |
+| `developer`       | string    | not null, unique          |
+| `genre`       | string    | not null, unique          |
 | `createdAt`       | datetime  | not null                  |
 | `updatedAt`       | datetime  | not null                  |
 
@@ -53,6 +53,7 @@ Schema for PostgresQL using Sequelize ORM
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
+| `title`           | string    | not null          |
 | `date`            | datetime  | not null                  |
 | `details`         | datetime  |                           |
 | `userId`          | integer   | not null, foreign key     |
