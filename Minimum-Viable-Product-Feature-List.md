@@ -5,7 +5,7 @@
 ## 2. New account creation, login, and guest/demo login
 - Users can sign up, sign in, log out
 - Users can use a demo login to try the site
-- Users can't use certain features without logging in (join a squad, comment on squad pages)
+- Users can't use certain features without logging in (join a squad, create events)
 
 ## 3. Squads
 - Logged in users can create or join Squads
