@@ -1,0 +1,91 @@
+
+Schema for PostgresQL using Sequelize ORM
+
+## `Users`
+
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `username`        | string    | not null, indexed, unique |
+| `email`           | string    | not null, indexed, unique |
+| `hashedPassword`  | string    | not null                  |
+| `createdAt`       | datetime  | not null                  |
+| `updatedAt`       | datetime  | not null                  |
+
+- unique index on `username`
+- unique index on `email`
+- Sequelize `belongsToMany` `Squads` association through `SquadUsers`
+- Sequelize `hasMany` `Events` association
+
+
+## `Games`
+
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `Title`           | string    | not null, unique          |
+| `Developer`       | string    | not null, unique          |
+| `createdAt`       | datetime  | not null                  |
+| `updatedAt`       | datetime  | not null                  |
+
+- unique index on `username`
+- unique index on `email`
+- Sequelize `belongsToMany` `Squads` association through `SquadGames`
+- Sequelize `hasMany` `Events` association
+
+## `Squads`
+
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `squadName`          | string    | not null                       |
+| `genre`              | string    | not null                       |
+| `userId`             | integer   | not null, indexed, foreign key |
+| `createdAt`          | datetime  | not null                       |
+| `updatedAt`          | datetime  | not null                       |
+
+- `userId` references `Users` table
+- Sequelize `belongsToMany` `Users` association through `SquadUsers`
+- Sequelize `belongsToMany` `Games` association through `SquadGames`
+- Sequelize `hasMany` `Events` association
+
+## `Events`
+
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `date`            | datetime  | not null                  |
+| `details`         | datetime  |                           |
+| `userId`          | integer   | not null, foreign key     |
+| `squadId`         | integer   | not null, foreign key     |
+| `gameId`          | integer   | foreign key               |
+| `createdAt`       | datetime  | not null                  |
+| `updatedAt`       | datetime  | not null                  |
+
+- Sequelize `belongsTo` `Users` association
+- Sequelize `belongsTo` `Squads` association
+- Sequelize `belongsTo` `Games` association
+
+## `SquadGames`
+
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `gameId`          | string    | not null, foreign key     |
+| `squadId`         | string    | not null, foreign key     |
+| `createdAt`       | datetime  | not null                  |
+| `updatedAt`       | datetime  | not null                  |
+
+- gameId references `Games`
+- squadId references `Squads`
+
+## `SquadUsers`
+
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `userId`          | string    | not null, foreign key     |
+| `squadId`         | string    | not null, foreign key     |
+| `createdAt`       | datetime  | not null                  |
+| `updatedAt`       | datetime  | not null                  |
+
+- userId references `Users`
+- squadId references `Squads`
