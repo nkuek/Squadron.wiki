@@ -25,6 +25,7 @@ Schema for PostgresQL using Sequelize ORM
 | `id`              | integer   | not null, primary key     |
 | `Title`           | string    | not null, unique          |
 | `Developer`       | string    | not null, unique          |
+| `Genre`       | string    | not null, unique          |
 | `createdAt`       | datetime  | not null                  |
 | `updatedAt`       | datetime  | not null                  |
 
