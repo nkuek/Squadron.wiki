@@ -36,7 +36,7 @@
 
 ## 8. Home Page
 - Home Page will have:
-  - List of groups near you
+  - List of upcoming events
   - List of most popular `squads` (listed by number of users)
   - List of squads by genre
   
