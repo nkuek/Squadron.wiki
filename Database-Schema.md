@@ -28,8 +28,6 @@ Schema for PostgresQL using Sequelize ORM
 | `createdAt`       | datetime  | not null                  |
 | `updatedAt`       | datetime  | not null                  |
 
-- unique index on `username`
-- unique index on `email`
 - Sequelize `belongsToMany` `Squads` association through `SquadGames`
 - Sequelize `hasMany` `Events` association
 
