@@ -12,9 +12,9 @@
 - `Squads` will have:
   - `Users`
   - `Squad Page`
-  - `Squad Posts`
   - `Squad Games`
   - `Squad Events`
+    - `Squad Events` should be listed on a calendar within the `Squad` page
   - `Squad Genre`
 
 ## 4. User Profile
