@@ -25,7 +25,11 @@ Schema for PostgresQL using Sequelize ORM
 | `id`              | integer   | not null, primary key     |
 | `name`           | string    | not null, unique          |
 | `image` | string | |
-| `genre`       | string    | not null, unique          |
+| `genres`       | array    | not null, unique          |
+| `rating`       | float    | not null, unique          |
+| `metacritic`       | integer    | not null, unique          |
+| `platforms`       | array    | not null, unique          |
+| `released`       | string    | not null, unique          |
 | `createdAt`       | datetime  | not null                  |
 | `updatedAt`       | datetime  | not null                  |
 
