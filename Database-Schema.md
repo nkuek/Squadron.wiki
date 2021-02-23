@@ -43,11 +43,9 @@ Schema for PostgresQL using Sequelize ORM
 | `id`                 | integer   | not null, primary key          |
 | `squadName`          | string    | not null                       |
 | `genres`              | array    | not null                       |
-| `userId`             | integer   | not null, indexed, foreign key |
 | `createdAt`          | datetime  | not null                       |
 | `updatedAt`          | datetime  | not null                       |
 
-- `userId` references `Users` table
 - Sequelize `belongsToMany` `Users` association through `SquadUsers`
 - Sequelize `belongsToMany` `Games` association through `SquadGames`
 - Sequelize `hasMany` `Events` association
