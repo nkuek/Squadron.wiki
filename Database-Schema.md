@@ -46,7 +46,7 @@ Schema for PostgresQL using Sequelize ORM
 | `createdAt`          | datetime  | not null                       |
 | `updatedAt`          | datetime  | not null                       |
 
-- Sequelize `belongsToMany` `Users` association through `SquadUsers`
+- Sequelize `belongsToMany` `Users` association through `Squadmates`
 - Sequelize `belongsToMany` `Games` association through `SquadGames`
 - Sequelize `hasMany` `Events` association
 
