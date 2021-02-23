@@ -56,8 +56,8 @@ Schema for PostgresQL using Sequelize ORM
 |:------------------|:---------:|:--------------------------|
 | `id`              | integer   | not null, primary key     |
 | `title`           | string    | not null          |
-| `date`            | datetime  | not null                  |
-| `details`         | datetime  |                           |
+| `date`            | date  | not null                  |
+| `details`         | date  |                           |
 | `userId`          | integer   | not null, foreign key     |
 | `squadId`         | integer   | not null, foreign key     |
 | `gameId`          | integer   | foreign key               |
