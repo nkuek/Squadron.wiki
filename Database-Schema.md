@@ -80,7 +80,7 @@ Schema for PostgresQL using Sequelize ORM
 - gameId references `Games`
 - squadId references `Squads`
 
-## `SquadUsers`
+## `Squadmates`
 
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
