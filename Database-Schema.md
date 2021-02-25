@@ -42,7 +42,7 @@ Schema for PostgresQL using Sequelize ORM
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
-| `squadName`          | string    | not null                       |
+| `squadName`          | string    | not null, unique                       |
 | `description`              | string    | not null                       |
 | `captainId`              | integer    | not null, foreign key                       |
 | `primaryType`              | string    | not null                       |
@@ -50,6 +50,7 @@ Schema for PostgresQL using Sequelize ORM
 | `createdAt`          | datetime  | not null                       |
 | `updatedAt`          | datetime  | not null                       |
 
+- unique index on `squadName`
 - Sequelize `belongsToMany` `Users` association through `Squadmates`
 - Sequelize `belongsToMany` `Games` association through `SquadGames`
 - Sequelize `hasMany` `Events` association
