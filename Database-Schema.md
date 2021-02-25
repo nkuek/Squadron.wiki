@@ -44,7 +44,8 @@ Schema for PostgresQL using Sequelize ORM
 | `squadName`          | string    | not null                       |
 | `description`              | string    | not null                       |
 | `captainId`              | integer    | not null                       |
-| `types`              | array    | not null                       |
+| `mainType`              | string    | not null                       |
+| `subType`              | string    |                        |
 | `createdAt`          | datetime  | not null                       |
 | `updatedAt`          | datetime  | not null                       |
 
