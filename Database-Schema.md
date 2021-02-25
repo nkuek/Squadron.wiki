@@ -16,6 +16,7 @@ Schema for PostgresQL using Sequelize ORM
 - unique index on `email`
 - Sequelize `belongsToMany` `Squads` association through `SquadUsers`
 - Sequelize `hasMany` `Events` association
+- Sequelize `hasMany` `Squads` association
 
 
 ## `Games`
@@ -43,7 +44,7 @@ Schema for PostgresQL using Sequelize ORM
 | `id`                 | integer   | not null, primary key          |
 | `squadName`          | string    | not null                       |
 | `description`              | string    | not null                       |
-| `captainId`              | integer    | not null                       |
+| `userId`              | integer    | not null, foreign key                       |
 | `mainType`              | string    | not null                       |
 | `subType`              | string    |                        |
 | `createdAt`          | datetime  | not null                       |
@@ -52,6 +53,7 @@ Schema for PostgresQL using Sequelize ORM
 - Sequelize `belongsToMany` `Users` association through `Squadmates`
 - Sequelize `belongsToMany` `Games` association through `SquadGames`
 - Sequelize `hasMany` `Events` association
+- Sequelize `belongsTo` `Users` association
 
 ## `Events`
 
