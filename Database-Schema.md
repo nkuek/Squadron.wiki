@@ -43,7 +43,8 @@ Schema for PostgresQL using Sequelize ORM
 | `id`                 | integer   | not null, primary key          |
 | `squadName`          | string    | not null                       |
 | `description`              | string    | not null                       |
-| `captain`              | integer    | not null                       |
+| `captainId`              | integer    | not null                       |
+| `types`              | array    | not null                       |
 | `createdAt`          | datetime  | not null                       |
 | `updatedAt`          | datetime  | not null                       |
 
