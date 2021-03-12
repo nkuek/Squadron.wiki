@@ -86,6 +86,18 @@ Schema for PostgresQL using Sequelize ORM
 - gameId references `Games`
 - squadId references `Squads`
 
+## `UserGames`
+
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `gameId`          | string    | not null, foreign key     |
+| `userId`         | string    | not null, foreign key     |
+| `createdAt`       | datetime  | not null                  |
+| `updatedAt`       | datetime  | not null                  |
+
+- gameId references `Games`
+- userId references `Users`
+
 ## `Squadmates`
 
 | column name       | data type | details                   |
